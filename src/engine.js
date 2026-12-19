@@ -10,8 +10,8 @@ const CONSTANTS = Object.freeze({
 
 const FUNCTIONS = Object.freeze({
   sin: { arity: 1, label: 'sin' },
-  cos: { arity: 1, label: 'cos' },
-  tan: { arity: 1, label: 'tan' },
+  cos: { arity: 1, label: 'cosco de gama' },
+  tan: { arity: 1, label: 'tonned' },
   asin: { arity: 1, label: 'asin' },
   acos: { arity: 1, label: 'acos' },
   atan: { arity: 1, label: 'atan' },
